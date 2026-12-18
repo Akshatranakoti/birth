@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Birthday Surprise 💗</title>
+  <style>
+    :root { --pink:#ff6f9f; --deep:#d63375; --ink:#5d2942; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; min-height:100vh; display:grid; place-items:center;
+      font-family:"Trebuchet MS",Arial,sans-serif; color:var(--ink);
+      background:radial-gradient(circle at 15% 15%,#ffe0ec,transparent 32%),
+        radial-gradient(circle at 85% 80%,#ffd3e4,transparent 35%),
+        linear-gradient(135deg,#fff8fb,#ffeaf2);
+    }
+    .hearts { position:fixed; inset:0; pointer-events:none; overflow:hidden; }
+    .heart { position:absolute; bottom:-40px; opacity:.45; animation:floatUp linear infinite; }
+    @keyframes floatUp { to { transform:translateY(-115vh) rotate(25deg); opacity:0; } }
+    .card {
+      position:relative; z-index:1; width:min(92vw,650px); max-height:92vh;
+      overflow-y:auto; padding:clamp(28px,6vw,58px); text-align:center;
+      border:1px solid #ffffffc9; border-radius:30px; background:#ffffffdf;
+      box-shadow:0 24px 70px #b83d7020; backdrop-filter:blur(10px);
+    }
+    .eyebrow { text-transform:uppercase; letter-spacing:.2em; font-size:.75rem; font-weight:800; color:var(--deep); }
+    h1 { font-size:clamp(2.2rem,7vw,4rem); line-height:1.08; margin:18px 0 14px; }
+    p { font-size:clamp(1rem,2.8vw,1.2rem); line-height:1.75; margin:0 auto 22px; max-width:500px; }
+    .emoji { font-size:3.2rem; display:block; margin-bottom:10px; animation:pulse 1.8s infinite; }
+    @keyframes pulse { 50% { transform:scale(1.12); } }
+    .buttons { display:flex; justify-content:center; align-items:center; gap:16px; flex-wrap:wrap; min-height:58px; margin-top:26px; }
+    button,.surprise-link {
+      border:0; border-radius:999px; padding:15px 30px; font-size:1rem; font-weight:800;
+      cursor:pointer; transition:transform .18s,box-shadow .18s; text-decoration:none;
+      display:inline-flex; align-items:center; justify-content:center;
+    }
+    button:hover,.surprise-link:hover { transform:translateY(-3px); box-shadow:0 10px 24px #d6337530; }
+    #yesBtn,.surprise-link { color:white; background:linear-gradient(135deg,var(--pink),var(--deep)); }
+    #noBtn { color:#9c496a; background:#ffe4ee; border:1px solid #ffc6dc; }
+    .hidden { display:none !important; }
+    .message { text-align:left; }
+    .surprise-box { margin:22px auto 10px; width:150px; height:125px; cursor:pointer; border:0; background:transparent; padding:0; display:block; }
+    .gift { font-size:6.5rem; filter:drop-shadow(0 10px 8px #d6337525); transition:transform .25s; display:block; }
+    .surprise-box:hover .gift { transform:translateY(-7px) rotate(-4deg) scale(1.05); }
+    .small { font-size:.88rem; color:#9b6480; margin-top:14px; }
+    .footer { font-size:.8rem; opacity:.65; margin-top:28px; }
+    @media(max-width:420px) { .card { padding:28px 20px; } button,.surprise-link { padding:14px 24px; } }
+  </style>
+</head>
+<body>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+  <main class="card">
+    <section id="questionPage">
+      <span class="emoji">💗</span>
+      <div class="eyebrow">A little surprise for someone special</div>
+      <h1>Hey, Chandu! ❤️</h1>
+      <p>Someone as kind, calm and special as you deserves a little birthday surprise. Ready to see what I made for you? 🥹</p>
+      <div class="buttons">
+        <button id="yesBtn" type="button">I'm ready! ✨</button>
+        <button id="noBtn" type="button">Maybe later 🙈</button>
+      </div>
+      <div class="small" id="hint">Psst… there is a little surprise waiting for you 😉</div>
+    </section>
+
+    <section id="lovePage" class="hidden">
+      <span class="emoji">🥰</span>
+      <div class="eyebrow">For my favorite person</div>
+      <h1>Happy Birthday, my Chandu ❤️🎂</h1>
+
+      <div class="message">
+        <p>I honestly don't know where to begin because there are so many things I want to tell you. You're someone who has become much more special to me than just a friend. What we share is something I genuinely value, and I'm really grateful to have you in my life. ❤️</p>
+
+        <p>You have one of the most beautiful hearts I've ever known. The way you care for people, the way you always think about your family, and how you put everyone else's happiness before your own says so much about the person you are. Sometimes, I feel you think about everyone except yourself. I wish you would give yourself the same love, care and attention that you so effortlessly give to others.</p>
+
+        <p>I really admire how calm and responsible you are. No matter how much you have going on, you always try to handle things with so much maturity. The way you take care of your family and think about their happiness is something I respect about you so much. Never change that beautiful part of yourself.</p>
+
+        <p>And your smile… honestly, there's something so special about it. I don't know if you realise how pretty you look when you smile, but I hope you never stop smiling like that. And that little black bindi of yours? I don't know how to explain it, but it makes you look even more beautiful. Sometimes, it's the smallest things about someone that stay in your heart, and these are some of mine. 🥹🖤</p>
+
+        <p>On your birthday, I just want to wish you all the happiness you deserve. I hope life gives you back all the love you keep giving to everyone. I hope your dreams come true, your worries become lighter, and you always have reasons to smile. And please, never forget that you deserve to be cared for too. You don't always have to be the strong and responsible one.</p>
+
+        <p>I'm really happy that we found each other. I don't know what the future holds, but I know that you are someone I want to keep close to my heart. Thank you for being you, for your kindness, your beautiful soul, your smile and all the little things that make you special.</p>
+
+        <p><strong>Happy Birthday once again, Chandu! ❤️🧿</strong> Keep smiling, keep being the beautiful soul you are, and never let this world take away that softness and kindness from your heart.</p>
+
+        <p><strong>You are special, more than you probably realise. ❤️</strong></p>
+      </div>
+
+      <p><strong>And now, Chandu… there's one more little surprise for you. 🎁</strong></p>
+      <button class="surprise-box" id="giftBtn" type="button" aria-label="Play your birthday video">
+        <span class="gift">🎁</span>
+      </button>
+      <button class="surprise-link" id="playVideoBtn" type="button">Play your surprise ✨</button>
+      <div class="small">Tap the gift or button to watch your birthday video here. ❤️</div>
+
+      <div id="driveVideoWrap" class="hidden" style="width:100%; max-width:520px; margin:24px auto 0;">
+        <div style="position:relative; width:100%; aspect-ratio:9/16; background:#160d12; border-radius:18px; overflow:hidden; box-shadow:0 12px 35px #5d294233;">
+          <iframe
+            id="driveVideo"
+            src="https://drive.google.com/file/d/1VGpwFzmui3FGvAogBCFKMv6283Hm--K4/preview"
+            title="Chandu's birthday video"
+            style="position:absolute; inset:0; width:100%; height:100%; border:0;"
+            allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <div class="small">If playback doesn't begin, press the play button inside the video. 🎵</div>
+      </div>
+      <div class="footer">Made with lots of warmth and care 💗</div>
+    </section>
+  </main>
+
+  <script>
+    const questionPage = document.getElementById("questionPage");
+    const lovePage = document.getElementById("lovePage");
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+    const hint = document.getElementById("hint");
+    const giftBtn = document.getElementById("giftBtn");
+    const playVideoBtn = document.getElementById("playVideoBtn");
+    const driveVideoWrap = document.getElementById("driveVideoWrap");
+
+    // The No button playfully escapes whenever she tries to reach it.
+    function moveNoButton() {
+      const margin = 18;
+      const maxX = Math.max(margin, window.innerWidth - noBtn.offsetWidth - margin);
+      const maxY = Math.max(margin, window.innerHeight - noBtn.offsetHeight - margin);
+      const x = margin + Math.random() * Math.max(0, maxX - margin);
+      const y = margin + Math.random() * Math.max(0, maxY - margin);
+
+      noBtn.style.position = "fixed";
+      noBtn.style.left = `${x}px`;
+      noBtn.style.top = `${y}px`;
+      noBtn.style.zIndex = "10";
+      hint.textContent = "Hehe! You can't catch this one 😜 Just tap I'm ready! 💖";
+    }
+
+    // Desktop: move as soon as the pointer gets close enough to enter the button.
+    noBtn.addEventListener("pointerenter", moveNoButton);
+    // Extra fallback for touchscreens and any pointer that manages to press it.
+    noBtn.addEventListener("pointerdown", event => {
+      event.preventDefault();
+      moveNoButton();
+    });
+    noBtn.addEventListener("touchstart", event => {
+      event.preventDefault();
+      moveNoButton();
+    }, { passive:false });
+    // Prevent keyboard activation too.
+    noBtn.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        moveNoButton();
+      }
+    });
+    noBtn.addEventListener("click", event => {
+      event.preventDefault();
+      moveNoButton();
+    });
+
+    yesBtn.addEventListener("click", () => {
+      questionPage.classList.add("hidden");
+      lovePage.classList.remove("hidden");
+
+      window.scrollTo({ top:0, behavior:"smooth" });
+    });
+
+    function showDriveVideo() {
+      driveVideoWrap.classList.remove("hidden");
+      driveVideoWrap.scrollIntoView({ behavior:"smooth", block:"center" });
+    }
+
+    giftBtn.addEventListener("click", showDriveVideo);
+    playVideoBtn.addEventListener("click", showDriveVideo);
+
+    // Floating hearts in the background.
+    const hearts = document.getElementById("hearts");
+    const symbols = ["💗", "💕", "♡", "💖", "✨"];
+    for (let i = 0; i < 24; i++) {
+      const item = document.createElement("span");
+      item.className = "heart";
+      item.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+      item.style.left = Math.random() * 100 + "%";
+      item.style.animationDuration = (8 + Math.random() * 12) + "s";
+      item.style.animationDelay = (-Math.random() * 18) + "s";
+      item.style.fontSize = (14 + Math.random() * 22) + "px";
+      hearts.appendChild(item);
+    }
+  </script>
+</body>
+</html>
